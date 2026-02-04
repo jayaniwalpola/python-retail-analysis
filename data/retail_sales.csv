@@ -1,0 +1,18 @@
+order_id,order_date,channel,customer_name,city,state,product_name,category,quantity,unit_price,line_revenue
+1001,2025-12-03,Online,Amaya Perera,Melbourne,VIC,Wireless Mouse,Electronics,1,25,25
+1001,2025-12-03,Online,Amaya Perera,Melbourne,VIC,USB-C Cable,Electronics,2,12,24
+1002,2025-12-04,Store,Noah Silva,Sydney,NSW,Notebook A5,Stationery,3,6.5,19.5
+1002,2025-12-04,Store,Noah Silva,Sydney,NSW,Ballpoint Pen Pack,Stationery,2,4.2,8.4
+1003,2025-12-05,Online,Liam Fernando,Melbourne,VIC,Mechanical Keyboard,Electronics,1,85,85
+1003,2025-12-05,Online,Liam Fernando,Melbourne,VIC,USB-C Cable,Electronics,1,12,12
+1005,2025-12-10,Store,Amaya Perera,Melbourne,VIC,Water Bottle 1L,Lifestyle,2,18,36
+1005,2025-12-10,Store,Amaya Perera,Melbourne,VIC,Notebook A5,Stationery,2,6.5,13
+1006,2025-12-11,Online,Mia Chen,Melbourne,VIC,Yoga Mat,Lifestyle,1,35,35
+1006,2025-12-11,Online,Mia Chen,Melbourne,VIC,USB-C Cable,Electronics,3,12,36
+1007,2025-12-12,Store,Ava Kumara,Perth,WA,Ballpoint Pen Pack,Stationery,5,4.2,21
+1008,2025-12-14,Online,Lucas Brown,Sydney,NSW,Wireless Mouse,Electronics,2,25,50
+1008,2025-12-14,Online,Lucas Brown,Sydney,NSW,Desk Lamp,Home,1,45,45
+1009,2025-12-18,Online,Noah Silva,Sydney,NSW,Mechanical Keyboard,Electronics,1,85,85
+1009,2025-12-18,Online,Noah Silva,Sydney,NSW,Water Bottle 1L,Lifestyle,1,18,18
+1010,2025-12-20,Store,Liam Fernando,Melbourne,VIC,Notebook A5,Stationery,4,6.5,26
+1010,2025-12-20,Store,Liam Fernando,Melbourne,VIC,USB-C Cable,Electronics,2,12,24
